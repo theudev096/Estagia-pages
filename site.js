@@ -1,7 +1,7 @@
-// Cole aqui o link compartilhável do arquivo no Google Drive.
-// Exemplo: https://drive.google.com/file/d/ID_DO_ARQUIVO/view?usp=sharing
+// Aponta sempre para a release mais recente: para lançar uma versão nova,
+// basta subir um arquivo chamado estagia.apk em uma nova release.
 const DOWNLOAD_URL =
-  "https://drive.google.com/file/d/1KAqYhMQTIqX7dyIUQ4SqkS68Z98P4trj/view?usp=drive_link";
+  "https://github.com/theudev096/Estagia-pages/releases/latest/download/estagia.apk";
 
 const downloadLinks = document.querySelectorAll("[data-download]");
 const downloadNote = document.querySelector("#download-note");
