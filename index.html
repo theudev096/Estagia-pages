@@ -7,7 +7,7 @@
       name="description"
       content="Estagia é um diário de estágio para registrar atividades, acompanhar horas e gerar relatórios com inteligência artificial."
     />
-    <meta name="theme-color" content="#228c48" />
+    <meta name="theme-color" content="#0a0e09" />
     <meta property="og:title" content="Estagia | Seu diário de estágio" />
     <meta
       property="og:description"
@@ -16,7 +16,8 @@
     <meta property="og:image" content="site-assets/app-icon.png" />
     <meta property="og:type" content="website" />
     <title>Estagia | Seu diário de estágio</title>
-    <link rel="icon" href="site-assets/app-icon.png" />
+    <link rel="icon" type="image/svg+xml" href="site-assets/logo.svg" />
+    <link rel="apple-touch-icon" href="site-assets/app-icon.png" />
     <link rel="stylesheet" href="styles.css" />
     <script src="site.js" defer></script>
   </head>
@@ -56,7 +57,7 @@
             <span style="grid-area: 4 / 4; animation-duration: 3s; animation-delay: -2.29s;"></span>
           </div>
           <p class="eyebrow">Seu diário de estágio</p>
-          <h1>Seu estágio, organizado.</h1>
+          <h1>Seu estágio, <span class="hl">organizado</span>.</h1>
           <p class="hero-lead">
             Registre atividades, acompanhe horas e transforme sua rotina em
             relatórios com inteligência artificial.
@@ -89,7 +90,7 @@
 
       <section class="capture-section" id="recursos">
         <div class="capture-copy" data-reveal>
-          <h2>Registrar leva menos tempo do que lembrar depois.</h2>
+          <h2>Registrar leva menos tempo do que <span class="hl">lembrar depois</span>.</h2>
           <p>
             Escreva o que fez ou use a transcrição por voz. Organize o dia em
             blocos e mantenha cada atividade no lugar certo.
@@ -128,7 +129,7 @@
 
       <section class="connected-section" id="mapa-mental">
         <div class="section-heading" data-reveal>
-          <h2>Do registro ao entendimento.</h2>
+          <h2>Do registro ao <span class="hl">entendimento</span>.</h2>
           <p>
             O Estagia conecta as memórias do seu trabalho e prepara o material
             que você precisa apresentar.
@@ -194,22 +195,51 @@
         </div>
       </section>
 
-      <section class="privacy-section" id="privacidade">
-        <div class="privacy-statement" data-reveal>
-          <img src="site-assets/app-icon.png" width="84" height="84" alt="" />
-          <div>
-            <h2>Seus registros ficam com você.</h2>
-            <p>
-              O app funciona de forma local. Registrar uma atividade não
-              depende de conexão com a internet ou de uma conta obrigatória.
-            </p>
-          </div>
+      <section class="security-section" id="privacidade">
+        <div class="security-copy" data-reveal>
+          <p class="eyebrow">Privacidade e segurança</p>
+          <h2>Seu diário fica <span class="hl">com você</span>.</h2>
+          <p class="security-lead">
+            O app funciona de forma local: registrar não depende de internet
+            nem de conta. E o que você escreve é protegido por padrão.
+          </p>
+          <ul class="security-list">
+            <li>
+              <span class="security-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10.5" width="16" height="10" rx="2.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/><path d="M12 14.5v2.5"/></svg></span>
+              <div>
+                <h3>Criptografado no aparelho</h3>
+                <p>O banco de dados é criptografado, sem nenhuma configuração.</p>
+              </div>
+            </li>
+            <li>
+              <span class="security-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5.5c0 4.2 2.9 8 7 9.5 4.1-1.5 7-5.3 7-9.5V6l-7-3Z"/><path d="m9.2 12 2 2 3.8-4"/></svg></span>
+              <div>
+                <h3>Bloqueio do app, se você quiser</h3>
+                <p>Usa o PIN, padrão ou biometria do próprio celular.</p>
+              </div>
+            </li>
+            <li>
+              <span class="security-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a4.5 4.5 0 0 1-.4-9A6 6 0 0 1 18 9.5a4 4 0 0 1-.5 8.5H7Z"/><path d="M12 11.5v4.5m-2-2h4"/></svg></span>
+              <div>
+                <h3>Backup com a sua senha</h3>
+                <p>No Google Drive, opcional. Só você abre a cópia, e a senha não pode ser recuperada.</p>
+              </div>
+            </li>
+          </ul>
+          <p class="privacy-detail">
+            Sem anúncios, sem rastreamento, sem venda de dados.
+            <a href="privacidade.html">Leia a política completa →</a>
+          </p>
         </div>
-        <p class="privacy-detail" data-reveal>
-          Configure o provedor de inteligência artificial que preferir e
-          mantenha o controle sobre a sua rotina de estágio.
-          <a href="privacidade.html">Leia a política completa →</a>
-        </p>
+        <div class="security-visual" data-reveal>
+          <img
+            src="site-assets/mocks/settings-security.webp"
+            width="640"
+            height="938"
+            loading="lazy"
+            alt="Ajustes do Estagia com as opções Bloquear o app, Criptografia dos dados ativa e Backup no Google Drive com senha"
+          />
+        </div>
       </section>
 
       <section class="download-section" id="download">
