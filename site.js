@@ -2,7 +2,6 @@
 // basta subir um arquivo chamado estagia.apk em uma nova release.
 const DOWNLOAD_URL =
   "https://github.com/theudev096/Estagia-pages/releases/latest/download/estagia.apk";
-
 const downloadLinks = document.querySelectorAll("[data-download]");
 const downloadNote = document.querySelector("#download-note");
 
