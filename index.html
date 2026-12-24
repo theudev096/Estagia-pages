@@ -7,7 +7,7 @@
       name="description"
       content="Estagia é um diário de estágio para registrar atividades, acompanhar horas e gerar relatórios com inteligência artificial."
     />
-    <meta name="theme-color" content="#0a0e09" />
+    <meta name="theme-color" content="#070a06" />
     <meta property="og:title" content="Estagia | Seu diário de estágio" />
     <meta
       property="og:description"
@@ -19,9 +19,11 @@
     <link rel="icon" type="image/svg+xml" href="site-assets/logo.svg" />
     <link rel="apple-touch-icon" href="site-assets/app-icon.png" />
     <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="home.css" />
     <script src="site.js" defer></script>
+    <script src="home.js" defer></script>
   </head>
-  <body>
+  <body class="home">
     <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
 
     <header class="site-header">
@@ -31,6 +33,7 @@
       </a>
 
       <nav aria-label="Navegação principal">
+        <a href="#ano">O ano</a>
         <a href="#recursos">Recursos</a>
         <a href="#privacidade">Privacidade</a>
         <a class="nav-download" href="#download" data-download>Baixar</a>
@@ -38,116 +41,164 @@
     </header>
 
     <main id="conteudo">
-      <section class="hero" id="inicio">
-        <div class="hero-copy" data-reveal>
-          <div class="mini-brand-mark" aria-hidden="true">
-            <span style="grid-area: 1 / 1; animation-duration: 6s; animation-delay: 0s;"></span>
-            <span style="grid-area: 1 / 2; animation-duration: 3s; animation-delay: -1.1s;"></span>
-            <span style="grid-area: 1 / 3; animation-duration: 6s; animation-delay: -4.4s;"></span>
-            <span style="grid-area: 1 / 4; animation-duration: 3s; animation-delay: -0.3s;"></span>
-            <span style="grid-area: 2 / 1; animation-duration: 6s; animation-delay: -2.79s;"></span>
-            <span style="grid-area: 2 / 2; animation-duration: 3s; animation-delay: -2.5s;"></span>
-            <span style="grid-area: 2 / 3; animation-duration: 6s; animation-delay: -1.19s;"></span>
-            <span style="grid-area: 2 / 4; animation-duration: 3s; animation-delay: -1.69s;"></span>
-            <span style="grid-area: 3 / 1; animation-duration: 6s; animation-delay: -5.58s;"></span>
-            <span style="grid-area: 3 / 2; animation-duration: 3s; animation-delay: -0.89s;"></span>
-            <span style="grid-area: 3 / 3; animation-duration: 6s; animation-delay: -3.98s;"></span>
-            <span style="grid-area: 4 / 1; animation-duration: 3s; animation-delay: -0.09s;"></span>
-            <span style="grid-area: 4 / 2; animation-duration: 6s; animation-delay: -2.38s;"></span>
-            <span style="grid-area: 4 / 4; animation-duration: 3s; animation-delay: -2.29s;"></span>
+      <!-- 1. HERO: o campo de blocos é o palco -->
+      <section class="hero" id="inicio" data-field-host>
+        <canvas class="field" data-field="hero" aria-hidden="true"></canvas>
+
+        <div class="hero-inner">
+          <div class="hero-copy" data-field-mask>
+            <p class="hero-tag">
+              <span class="tag-dot" aria-hidden="true"></span>
+              Diário de estágio para Android
+            </p>
+            <h1>
+              <span class="line"><span>Seu estágio,</span></span>
+              <span class="line"><span><em class="sweep">bloco a bloco</em>.</span></span>
+            </h1>
+            <p class="hero-lead">
+              Registre o dia em segundos. O Estagia organiza, conecta e
+              transforma tudo em relatório com IA, sem conta e sem nuvem.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#download" data-download>
+                Baixar para Android
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
+              </a>
+              <a class="button button-ghost" href="#ano">Ver como funciona</a>
+            </div>
+            <ul class="hero-facts" aria-label="Destaques">
+              <li><strong>0</strong> contas</li>
+              <li><strong>100%</strong> no aparelho</li>
+              <li><strong>PDF</strong> pronto</li>
+            </ul>
           </div>
-          <p class="eyebrow">Seu diário de estágio</p>
-          <h1>Seu estágio, <span class="hl">organizado</span>.</h1>
-          <p class="hero-lead">
-            Registre atividades, acompanhe horas e transforme sua rotina em
-            relatórios com inteligência artificial.
-          </p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#download" data-download>
-              Baixar para Android
-            </a>
-            <a class="button button-secondary" href="#recursos">
-              Conhecer o app
-            </a>
+
+          <div class="hero-stage">
+            <div class="phone-wrap" data-tilt>
+              <img
+                class="phone-hero"
+                src="site-assets/mocks/timeline-front.webp"
+                width="700"
+                height="1478"
+                alt="Tela de registros do Estagia mostrando atividades e progresso de horas"
+                fetchpriority="high"
+              />
+            </div>
+            <div class="chip chip-a" aria-hidden="true">
+              <span class="chip-cell"></span> Atividade registrada
+            </div>
+            <div class="chip chip-b" aria-hidden="true">
+              <span class="chip-cell chip-cell-ink"></span> Mapa mental atualizado
+            </div>
+            <div class="chip chip-c" aria-hidden="true">
+              <span class="chip-cell"></span> Relatório pronto · PDF
+            </div>
           </div>
         </div>
 
-        <div class="hero-visual" data-reveal>
-          <img
-            class="phone-mock phone-mock-hero"
-            src="site-assets/mocks/timeline-front.webp"
-            width="700"
-            height="1478"
-            alt="Tela de registros do Estagia mostrando atividades e progresso de horas"
-            fetchpriority="high"
-          />
-          <div class="hero-note" aria-hidden="true">
-            <strong>Registre hoje.</strong>
-            <span>O relatório se constrói com o tempo.</span>
+        <p class="hero-hint" aria-hidden="true">Passe o cursor ou toque nos blocos</p>
+      </section>
+
+      <!-- 2. FAIXAS CRUZADAS -->
+      <div class="tapes" aria-hidden="true">
+        <div class="tape tape-lime">
+          <div class="tape-track">
+            <span>Registre</span><i></i><span>Conecte</span><i></i><span>Relate</span><i></i>
+            <span>Registre</span><i></i><span>Conecte</span><i></i><span>Relate</span><i></i>
+            <span>Registre</span><i></i><span>Conecte</span><i></i><span>Relate</span><i></i>
+            <span>Registre</span><i></i><span>Conecte</span><i></i><span>Relate</span><i></i>
           </div>
+        </div>
+        <div class="tape tape-ink">
+          <div class="tape-track tape-track-rev">
+            <span>Cada dia é um bloco</span><i></i><span>Seu estágio em um olhar</span><i></i>
+            <span>Cada dia é um bloco</span><i></i><span>Seu estágio em um olhar</span><i></i>
+            <span>Cada dia é um bloco</span><i></i><span>Seu estágio em um olhar</span><i></i>
+            <span>Cada dia é um bloco</span><i></i><span>Seu estágio em um olhar</span><i></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. O ANO INTEIRO -->
+      <section class="year" id="ano">
+        <div class="year-head" data-reveal>
+          <h2>Seu estágio inteiro, <span class="hl">num olhar</span>.</h2>
+          <p>
+            Cada bloco é um dia. Quanto mais forte o lime, mais você
+            registrou. Em meses, o histórico vira uma memória que dá para ler.
+          </p>
+        </div>
+
+        <div class="heat-card" data-reveal>
+          <div class="heat-stats">
+            <div>
+              <span class="stat-num" data-count="hours">0</span><span class="stat-unit">h</span>
+              <span class="stat-label">horas registradas</span>
+            </div>
+            <div>
+              <span class="stat-num" data-count="days">0</span>
+              <span class="stat-label">dias com registro</span>
+            </div>
+            <div>
+              <span class="stat-num" data-count="peak">0</span><span class="stat-unit">h</span>
+              <span class="stat-label">na semana mais cheia</span>
+            </div>
+          </div>
+
+          <div class="heat-scroll">
+            <div class="heat-months" data-heat-months aria-hidden="true"></div>
+            <div class="heat-grid" data-heat role="img" aria-label="Exemplo de calendário de atividades do Estagia, com um bloco para cada dia"></div>
+          </div>
+
+          <div class="heat-foot">
+            <span>Exemplo ilustrativo</span>
+            <span class="heat-legend" aria-hidden="true">
+              menos
+              <i data-l="0"></i><i data-l="1"></i><i data-l="2"></i><i data-l="3"></i><i data-l="4"></i>
+              mais
+            </span>
+          </div>
+          <div class="heat-tip" data-heat-tip aria-hidden="true" hidden></div>
         </div>
       </section>
 
-      <section class="capture-section" id="recursos">
-        <div class="capture-copy" data-reveal>
-          <h2>Registrar leva menos tempo do que <span class="hl">lembrar depois</span>.</h2>
-          <p>
-            Escreva o que fez ou use a transcrição por voz. Organize o dia em
-            blocos e mantenha cada atividade no lugar certo.
-          </p>
-          <ul class="plain-list">
-            <li>Registros organizados por data</li>
-            <li>Acompanhamento da carga horária</li>
-            <li>Texto dividido em blocos claros</li>
-          </ul>
-          <div class="mini-heatmap" aria-hidden="true">
-            <span data-level="1" style="animation-duration: 6s; animation-delay: -0.00s;"></span><span data-level="3" style="animation-duration: 3s; animation-delay: -1.10s;"></span><span data-level="0" style="animation-duration: 6s; animation-delay: -4.40s;"></span><span data-level="2" style="animation-duration: 3s; animation-delay: -0.30s;"></span><span data-level="4" style="animation-duration: 6s; animation-delay: -2.79s;"></span><span data-level="1" style="animation-duration: 3s; animation-delay: -2.50s;"></span><span data-level="2" style="animation-duration: 6s; animation-delay: -1.19s;"></span>
-            <span data-level="0" style="animation-duration: 3s; animation-delay: -1.69s;"></span><span data-level="3" style="animation-duration: 6s; animation-delay: -5.58s;"></span><span data-level="1" style="animation-duration: 3s; animation-delay: -0.89s;"></span><span data-level="0" style="animation-duration: 6s; animation-delay: -3.98s;"></span><span data-level="4" style="animation-duration: 3s; animation-delay: -0.09s;"></span><span data-level="2" style="animation-duration: 6s; animation-delay: -2.38s;"></span><span data-level="1" style="animation-duration: 3s; animation-delay: -2.29s;"></span>
-
-            <span data-level="0" style="animation-duration: 6s; animation-delay: -0.77s;"></span><span data-level="2" style="animation-duration: 3s; animation-delay: -1.49s;"></span><span data-level="1" style="animation-duration: 6s; animation-delay: -5.17s;"></span><span data-level="4" style="animation-duration: 3s; animation-delay: -0.68s;"></span><span data-level="2" style="animation-duration: 6s; animation-delay: -3.56s;"></span><span data-level="0" style="animation-duration: 3s; animation-delay: -2.88s;"></span><span data-level="1" style="animation-duration: 6s; animation-delay: -1.96s;"></span>
-            <span data-level="3" style="animation-duration: 3s; animation-delay: -2.08s;"></span><span data-level="4" style="animation-duration: 6s; animation-delay: -0.36s;"></span><span data-level="2" style="animation-duration: 3s; animation-delay: -1.28s;"></span><span data-level="1" style="animation-duration: 6s; animation-delay: -4.75s;"></span><span data-level="0" style="animation-duration: 3s; animation-delay: -0.48s;"></span><span data-level="3" style="animation-duration: 6s; animation-delay: -3.15s;"></span><span data-level="2" style="animation-duration: 3s; animation-delay: -2.67s;"></span>
-
-            <span data-level="2" style="animation-duration: 6s; animation-delay: -1.54s;"></span><span data-level="0" style="animation-duration: 3s; animation-delay: -1.87s;"></span><span data-level="1" style="animation-duration: 6s; animation-delay: -5.94s;"></span><span data-level="3" style="animation-duration: 3s; animation-delay: -1.07s;"></span><span data-level="0" style="animation-duration: 6s; animation-delay: -4.34s;"></span><span data-level="4" style="animation-duration: 3s; animation-delay: -0.27s;"></span><span data-level="2" style="animation-duration: 6s; animation-delay: -2.73s;"></span>
-            <span data-level="1" style="animation-duration: 3s; animation-delay: -2.47s;"></span><span data-level="0" style="animation-duration: 6s; animation-delay: -1.13s;"></span><span data-level="3" style="animation-duration: 3s; animation-delay: -1.66s;"></span><span data-level="2" style="animation-duration: 6s; animation-delay: -5.52s;"></span><span data-level="4" style="animation-duration: 3s; animation-delay: -0.86s;"></span><span data-level="1" style="animation-duration: 6s; animation-delay: -3.92s;"></span><span data-level="0" style="animation-duration: 3s; animation-delay: -0.06s;"></span>
-
-            <span data-level="1" style="animation-duration: 6s; animation-delay: -2.32s;"></span><span data-level="2" style="animation-duration: 3s; animation-delay: -2.26s;"></span><span data-level="0" style="animation-duration: 6s; animation-delay: -0.71s;"></span><span data-level="1" style="animation-duration: 3s; animation-delay: -1.46s;"></span><span data-level="4" style="animation-duration: 6s; animation-delay: -5.11s;"></span><span data-level="2" style="animation-duration: 3s; animation-delay: -0.65s;"></span><span data-level="3" style="animation-duration: 6s; animation-delay: -3.50s;"></span>
-            <span data-level="0" style="animation-duration: 3s; animation-delay: -2.85s;"></span><span data-level="1" style="animation-duration: 6s; animation-delay: -1.90s;"></span><span data-level="2" style="animation-duration: 3s; animation-delay: -2.05s;"></span><span data-level="0" style="animation-duration: 6s; animation-delay: -0.30s;"></span><span data-level="3" style="animation-duration: 3s; animation-delay: -1.25s;"></span><span data-level="1" style="animation-duration: 6s; animation-delay: -4.69s;"></span><span data-level="4" style="animation-duration: 3s; animation-delay: -0.45s;"></span>
-          </div>
+      <!-- 4. RECURSOS EM BENTO -->
+      <section class="features" id="recursos">
+        <div class="features-head" data-reveal>
+          <h2>Do registro ao <span class="hl">relatório</span>, sem esforço.</h2>
         </div>
 
-        <div class="capture-visual" data-reveal>
-          <img
-            class="phone-mock phone-mock-dark"
-            src="site-assets/mocks/new-entry-tilt.webp"
-            width="820"
-            height="1435"
-            alt="Tela para criar um registro por texto ou transcrição por voz"
-            loading="lazy"
-          />
-        </div>
-      </section>
-
-      <section class="connected-section" id="mapa-mental">
-        <div class="section-heading" data-reveal>
-          <h2>Do registro ao <span class="hl">entendimento</span>.</h2>
-          <p>
-            O Estagia conecta as memórias do seu trabalho e prepara o material
-            que você precisa apresentar.
-          </p>
-        </div>
-
-        <div class="connected-grid">
-          <article class="visual-feature feature-map" data-reveal>
-            <div class="feature-copy">
-              <h3>Veja o que você construiu</h3>
+        <div class="bento">
+          <article class="tile tile-write" data-reveal data-spot>
+            <div class="tile-copy">
+              <p class="step">Registre</p>
+              <h3>Escreva do jeito que vier.</h3>
               <p>
-                Pessoas, atividades, habilidades e ferramentas aparecem em um
-                mapa mental criado a partir dos registros.
+                Texto corrido ou transcrição por voz. A IA separa pessoas,
+                atividades, habilidades e ferramentas para você.
               </p>
             </div>
-            <div class="map-previews">
+            <div class="composer" data-typing aria-hidden="true">
+              <div class="composer-box">
+                <span class="composer-text" data-typing-text></span><span class="caret"></span>
+              </div>
+              <div class="composer-tags" data-typing-tags>
+                <span class="tag tag-person"><b>Pessoa</b> Ana</span>
+                <span class="tag tag-act"><b>Atividade</b> Revisão do dashboard</span>
+                <span class="tag tag-skill"><b>Habilidade</b> SQL</span>
+                <span class="tag tag-tool"><b>Ferramenta</b> Power BI</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="tile tile-map" data-reveal data-spot>
+            <div class="tile-copy">
+              <p class="step">Conecte</p>
+              <h3>Veja o que você construiu.</h3>
+              <p>Um mapa mental criado a partir dos seus registros, em árvore ou em grafo.</p>
+            </div>
+            <div class="map-phones">
               <img
-                class="phone-mock phone-mock-tree"
                 src="site-assets/mocks/mind-map-tilt.webp"
                 width="760"
                 height="1330"
@@ -155,7 +206,6 @@
                 loading="lazy"
               />
               <img
-                class="phone-mock phone-mock-graph"
                 src="site-assets/mocks/mind-map-graph-tilt.webp"
                 width="760"
                 height="1330"
@@ -165,26 +215,24 @@
             </div>
           </article>
 
-          <article class="visual-feature feature-report" data-reveal>
-            <div class="feature-copy">
-              <h3>Gere relatórios com IA</h3>
+          <article class="tile tile-report" data-reveal data-spot>
+            <div class="tile-copy">
+              <p class="step">Relate</p>
+              <h3>Do diário ao documento.</h3>
               <p>
-                Escolha o período, revise o conteúdo e exporte o relatório em
-                PDF quando estiver pronto.
+                Escolha o período, revise o rascunho que a IA monta e exporte em
+                PDF. A palavra final continua sendo sua.
               </p>
-            </div>
-            <div class="report-note">
-              <span>Do diário ao documento</span>
-              <strong>
-                Suas anotações viram uma narrativa clara do estágio.
-              </strong>
-              <p>
-                A IA organiza o primeiro rascunho. Você revisa e mantém a
-                palavra final.
-              </p>
+              <div class="progress" data-progress aria-hidden="true">
+                <div class="progress-cells">
+                  <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                  <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                </div>
+                <span class="progress-label"><span data-progress-label>Gerando relatório…</span></span>
+              </div>
             </div>
             <img
-              class="phone-mock phone-mock-report"
+              class="report-phone"
               src="site-assets/mocks/reports-tilt.webp"
               width="820"
               height="1435"
@@ -195,9 +243,9 @@
         </div>
       </section>
 
-      <section class="security-section" id="privacidade">
+      <!-- 5. PRIVACIDADE -->
+      <section class="security" id="privacidade">
         <div class="security-copy" data-reveal>
-          <p class="eyebrow">Privacidade e segurança</p>
           <h2>Seu diário fica <span class="hl">com você</span>.</h2>
           <p class="security-lead">
             O app funciona de forma local: registrar não depende de internet
@@ -231,7 +279,9 @@
             <a href="privacidade.html">Leia a política completa →</a>
           </p>
         </div>
+
         <div class="security-visual" data-reveal>
+          <div class="lock" data-lock aria-hidden="true"></div>
           <img
             src="site-assets/mocks/settings-security.webp"
             width="640"
@@ -242,29 +292,35 @@
         </div>
       </section>
 
-      <section class="download-section" id="download">
-        <div data-reveal>
-          <h2>Comece o seu diário hoje.</h2>
-          <p>Baixe o Estagia para Android e registre sua próxima atividade.</p>
+      <!-- 6. DOWNLOAD -->
+      <section class="download" id="download" data-field-host>
+        <canvas class="field field-ink" data-field="download" aria-hidden="true"></canvas>
+        <div class="download-inner" data-field-mask data-reveal>
+          <h2>Comece o seu diário <span class="ink-hl">hoje</span>.</h2>
+          <p>Grátis, para Android. Sem conta, sem anúncios.</p>
           <a class="button button-download" href="#download" data-download>
             Fazer download
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
           </a>
           <p class="download-note" id="download-note" aria-live="polite"></p>
         </div>
       </section>
     </main>
 
-    <footer>
-      <a class="brand brand-footer" href="#inicio">
-        <img src="site-assets/app-icon.png" width="34" height="34" alt="" />
-        <span>Estag<span class="brand-accent">ia</span></span>
-      </a>
-      <p>Um diário para transformar experiência em aprendizado.</p>
-      <div class="legal-footer-links">
-        <a href="privacidade.html">Privacidade</a>
-        <a href="termos.html">Termos de serviço</a>
-        <a href="manual-usuario.pdf">Manual do usuário</a>
+    <footer class="home-footer">
+      <div class="footer-row">
+        <a class="brand brand-footer" href="#inicio">
+          <img src="site-assets/app-icon.png" width="34" height="34" alt="" />
+          <span>Estag<span class="brand-accent">ia</span></span>
+        </a>
+        <p>Um diário para transformar experiência em aprendizado.</p>
+        <div class="legal-footer-links">
+          <a href="privacidade.html">Privacidade</a>
+          <a href="termos.html">Termos de serviço</a>
+          <a href="manual-usuario.pdf">Manual do usuário</a>
+        </div>
       </div>
+      <p class="footer-word" aria-hidden="true">Estagia</p>
     </footer>
   </body>
 </html>
